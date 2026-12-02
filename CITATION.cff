@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Wenn Sie diese Arbeit oder den Code verwenden, zitieren Sie sie bitte wie folgt."
+type: dataset
+title: "Quadratur des Kreises – Hochpräzise Näherungsformel"
+abstract: "Diese Arbeit befasst sich mit dem klassischen geometrischen Problem der Quadratur des Kreises. Ziel der Untersuchung ist die Herleitung einer Näherungsformel zur Bestimmung des Flächeninhalts eines Kreises, die unmittelbar auf der Flächenberechnung eines Quadrats aufbaut. Die entwickelte Approximation erreicht dabei eine außerordentlich hohe Präzision: Selbst bei einer Skalierung auf die Dimensionen des beobachtbaren Universums liegt die resultierende Abweichung in einer Größenordnung unterhalb der Planck-Länge."
+authors:
+  - family-names: "[Duraku]"
+    given-names: "[Arton]"
+version: "1.0.0"
+date-released: 2026-12-03
+license: CC-BY-NC-4.0
+repository-code: "https://github.com[TheorieWerkstatt]/[Quadratur-des-Kreises]"
+keywords:
+  - "Quadratur des Kreises"
+  - "Squaring the Circle"
+  - "Geometrie"
+  - "Näherungsformel"
+  - "Mathematik"
