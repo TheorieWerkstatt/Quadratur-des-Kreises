@@ -8,6 +8,15 @@ Die Datei [`QuadraturDesKreises.lean`](QuadraturDesKreises.lean) enthält die vo
 * **Kettenbruch- & Fehleranalyse:** Formale Beweise der oberen Fehlerschranken sowie der Sicherheitskorridore für 761 und 10.000 Nachkommastellen.
 * **Exakte Spiralkonstruktionen:** Beweis der Quadratur des Kreises über die Archimedische Spirale (inklusive Euklidischem Höhensatz) sowie der Würfelverdopplung über die logarithmische Spirale.
 
+## Numerische Verifikation (Python)
+
+Das begleitende Skript [`verifikation.py`](verifikation.py) demonstriert die numerische Präzision der 761-stelligen Prozent-Approximation ($A = d^2 \cdot \frac{\text{Prozent}}{100}$) auf der Skala des beobachtbaren Universums ($d = 8{,}8 \times 10^{26}\text{ m}$) und bestätigt die Einhaltung des in Lean 4 bewiesenen Sicherheitskorridors sowie die Unterschreitung der Planck-Länge.
+
+```bash
+python3 verifikation.py
+```
+
+
 
 ## Lizenz
 
