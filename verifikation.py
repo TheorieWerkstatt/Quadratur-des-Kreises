@@ -2,6 +2,18 @@
 Numerische Verifikation: Quadratur des Kreises (Prozent-Approximation)
 Ergänzendes Skript zum formalen Lean-4-Beweis (QuadraturDesKreises.lean).
 
+Autor:   Arton Duraku (ORCID: 0009-0005-8245-2848)
+Lizenz:  CC BY-NC 4.0 (https://creativecommons.org)
+Copyright (c) 2026 Arton Duraku
+
+Prüft die Flächenformel A = d^2 * (prozent_761 / 100) auf der Skala des
+beobachtbaren Universums und vergleicht die Abweichung mit der Planck-Länge.
+"""
+
+"""
+Numerische Verifikation: Quadratur des Kreises (Prozent-Approximation)
+Ergänzendes Skript zum formalen Lean-4-Beweis (QuadraturDesKreises.lean).
+
 Prüft die Flächenformel A = d^2 * (prozent_761 / 100) auf der Skala des
 beobachtbaren Universums und vergleicht die Abweichung mit der Planck-Länge.
 """
