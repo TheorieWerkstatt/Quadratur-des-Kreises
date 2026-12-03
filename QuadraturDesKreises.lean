@@ -1,3 +1,12 @@
+/-
+Formale Verifikation: Quadratur des Kreises
+Maschinengestützter mathematischer Beweis in Lean 4 (Mathlib).
+
+Autor:   Arton Duraku (ORCID: 0009-0005-8245-2848)
+Lizenz:  CC BY-NC 4.0 (https://creativecommons.org)
+Copyright (c) 2026 Arton Duraku
+-/
+
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
